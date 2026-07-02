@@ -1,0 +1,37 @@
+<svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- stem -->
+  <path d="M100 255 C 100 200, 96 150, 100 100" />
+  <!-- main flower head -->
+  <g transform="translate(96,55)">
+    <path d="M0 30 C -18 22, -22 2, -8 -10 C 4 -20, 18 -16, 20 -2 C 22 10, 14 24, 0 30 Z" />
+    <path d="M0 30 C 6 14, 4 -2, -2 -16 C -6 -24, -2 -30, 6 -28" />
+    <path d="M-8 -10 C -14 -2, -14 10, -6 18" />
+    <path d="M20 -2 C 16 6, 8 12, 0 12" />
+    <circle cx="2" cy="-2" r="2.2" />
+  </g>
+  <!-- bud to the right -->
+  <g transform="translate(150,95)">
+    <path d="M0 0 C 10 -6, 18 -2, 18 8 C 18 16, 10 20, 0 16 Z" />
+    <path d="M0 0 C 6 4, 10 10, 8 18" />
+  </g>
+  <path d="M100 110 C 118 102, 134 98, 150 95" />
+  <!-- left leaf cluster -->
+  <g>
+    <path d="M100 140 C 70 132, 44 138, 22 158" />
+    <path d="M28 156 C 36 146, 34 132, 22 122" />
+    <path d="M28 156 C 38 158, 50 154, 56 144" />
+    <path d="M100 155 C 78 150, 60 154, 44 168" />
+    <path d="M48 166 C 54 158, 54 148, 46 140" />
+  </g>
+  <!-- right leaf cluster -->
+  <g>
+    <path d="M100 175 C 128 168, 152 174, 176 192" />
+    <path d="M170 190 C 164 180, 166 168, 178 158" />
+    <path d="M170 190 C 160 192, 148 188, 142 178" />
+    <path d="M100 195 C 122 192, 140 198, 156 212" />
+    <path d="M150 210 C 146 202, 148 192, 158 186" />
+  </g>
+  <!-- small lower leaves -->
+  <path d="M100 220 C 86 216, 74 220, 64 230" />
+  <path d="M100 230 C 112 226, 122 230, 130 238" />
+</svg>

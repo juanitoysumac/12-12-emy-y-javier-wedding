@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emy &amp; Javier — Nos casamos</title>
+<meta name="description" content="Emy & Javier se casan el 12 de diciembre de 2026 en Oaxaca, Oaxaca. Encuentra fecha, itinerario, hospedaje y confirma tu asistencia.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <span class="nav__mono">E &amp; J</span>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#itinerario">Itinerario</a></li>
+      <li><a href="#hospedaje">Hospedaje</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#regalos">Regalos</a></li>
+      <li><a href="#rsvp" class="nav__cta">Confirmar</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="inicio">
+  <div class="hero__inner">
+    <p class="eyebrow" data-field="fraseApertura">Nos casamos</p>
+    <h1 class="hero__names">
+      <span data-field="novios.nombre1">Emy</span>
+      <span class="hero__amp">&amp;</span>
+      <span data-field="novios.nombre2">Javier</span>
+    </h1>
+
+    <div class="hero__flower" aria-hidden="true"></div>
+
+    <p class="eyebrow eyebrow--save">Reserva la fecha</p>
+    <p class="hero__date" data-field="fechaTextoCorto">12 / 12 / 2026</p>
+    <p class="hero__city" data-field="ciudad">Oaxaca, Oaxaca</p>
+
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="countdown__item"><span class="countdown__num" id="cd-days">00</span><span class="countdown__label">días</span></div>
+      <div class="countdown__item"><span class="countdown__num" id="cd-hours">00</span><span class="countdown__label">hrs</span></div>
+      <div class="countdown__item"><span class="countdown__num" id="cd-mins">00</span><span class="countdown__label">min</span></div>
+      <div class="countdown__item"><span class="countdown__num" id="cd-secs">00</span><span class="countdown__label">seg</span></div>
+    </div>
+
+    <a href="#" class="btn btn--ghost" id="calendarBtn">Agregar al calendario</a>
+  </div>
+  <div class="hero__divider" aria-hidden="true"></div>
+</header>
+
+<!-- ============ NOTA PERSONAL ============ -->
+<section class="section section--note">
+  <div class="container container--narrow">
+    <p class="note" data-field="notaPersonal">
+      Con el corazón lleno de alegría, te invitamos a celebrar el inicio de nuestra nueva vida juntos.
+    </p>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ============ ITINERARIO ============ -->
+<section class="section" id="itinerario">
+  <div class="container">
+    <p class="section__eyebrow">Cuándo y dónde</p>
+    <h2 class="section__title">Itinerario</h2>
+
+    <div class="timeline" id="timelineList"></div>
+
+    <div class="dresscode" id="dresscodeBlock">
+      <p class="dresscode__label">Código de vestimenta</p>
+      <p class="dresscode__value" id="dresscodeValue">Casual elegante</p>
+      <div class="dresscode__detalle" id="dresscodeDetalle"></div>
+      <p class="dresscode__note" id="dresscodeNote"></p>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ============ HOSPEDAJE ============ -->
+<section class="section" id="hospedaje">
+  <div class="container">
+    <p class="section__eyebrow">Para quienes nos visitan</p>
+    <h2 class="section__title">Hospedaje</h2>
+    <p class="hotel-note" id="hotelNote"></p>
+
+    <h3 class="hotel-group__title">Tarifa preferencial — mencionar código de reserva</h3>
+    <div class="hotel-grid hotel-grid--preferencial" id="hotelGridPreferencial"></div>
+
+    <h3 class="hotel-group__title hotel-group__title--secondary">Otras opciones cercanas al centro</h3>
+    <div class="hotel-grid hotel-grid--general" id="hotelGridGeneral"></div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ============ GALERÍA ============ -->
+<section class="section" id="galeria">
+  <div class="container">
+    <p class="section__eyebrow">Nuestra historia</p>
+    <h2 class="section__title">Galería</h2>
+    <div class="gallery" id="galleryGrid"></div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ============ MESA DE REGALOS ============ -->
+<section class="section" id="regalos">
+  <div class="container container--narrow">
+    <p class="section__eyebrow">Con cariño</p>
+    <h2 class="section__title">Mesa de regalos</h2>
+    <p class="gift-intro" id="giftIntro"></p>
+    <div class="gift-grid" id="giftGrid"></div>
+    <div class="transfer-card" id="transferCard" hidden>
+      <p class="transfer-card__title">Transferencia bancaria</p>
+      <dl class="transfer-card__list" id="transferList"></dl>
+    </div>
+  </div>
+</section>
+
+<div class="divider" aria-hidden="true"></div>
+
+<!-- ============ RSVP ============ -->
+<section class="section section--rsvp" id="rsvp">
+  <div class="container container--narrow">
+    <p class="section__eyebrow">Tu lugar nos importa</p>
+    <h2 class="section__title">Confirma tu asistencia</h2>
+    <p class="rsvp-deadline" id="rsvpDeadline"></p>
+
+    <form class="rsvp-form" id="rsvpForm">
+      <div class="field">
+        <label for="rsvpName">Nombre completo</label>
+        <input type="text" id="rsvpName" name="nombre" required autocomplete="name">
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="rsvpAttend">¿Asistirás?</label>
+          <select id="rsvpAttend" name="asistencia" required>
+            <option value="">Selecciona una opción</option>
+            <option value="si">Con gusto asistiré</option>
+            <option value="no">No podré asistir</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="rsvpGuests">Número de acompañantes</label>
+          <input type="number" id="rsvpGuests" name="acompanantes" min="0" max="10" value="0">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="rsvpDiet">Restricciones alimenticias (opcional)</label>
+        <input type="text" id="rsvpDiet" name="restricciones" placeholder="Vegetariano, alergias, etc.">
+      </div>
+
+      <div class="field">
+        <label for="rsvpMsg">Mensaje para los novios (opcional)</label>
+        <textarea id="rsvpMsg" name="mensaje" rows="3"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--solid">Enviar confirmación</button>
+      <p class="rsvp-status" id="rsvpStatus" role="status" aria-live="polite"></p>
+    </form>
+
+    <a href="#" class="whatsapp-link" id="whatsappLink" hidden>O confirma directamente por WhatsApp</a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__flower" aria-hidden="true"></div>
+  <p class="footer__names"><span data-field="novios.nombre1">Emy</span> &amp; <span data-field="novios.nombre2">Javier</span></p>
+  <p class="footer__date" data-field="fechaTextoCorto">12 / 12 / 2026</p>
+  <p class="footer__contact" id="footerContact"></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
